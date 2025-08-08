@@ -1,0 +1,1 @@
+# Simulated module 3 from main build

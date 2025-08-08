@@ -1,0 +1,8 @@
+
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Gemini Assistant
+Exec=termux-open --content-url file:///data/data/com.termux/files/home/storage/downloads/GeminiMaster/run.sh
+Icon=utilities-terminal
+Terminal=false
